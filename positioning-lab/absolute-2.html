@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Positioning Lab | Absolute 2</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #ececec;
+      color: #fff;
+      font: bold 16px/24px Tahoma, Geneva, sans-serif;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      padding: 50px 0;
+      color: #000;
+      font-weight: normal;
+      line-height: normal;
+    }
+
+    #wrapper {
+      position: relative;
+      width: min(800px, 80vw);
+      aspect-ratio: 1;
+      margin: 0 auto 50px;
+      background-color: #fff;
+      text-shadow: 2px 2px #000;
+    }
+
+    #navy,
+    #teal,
+    #blue,
+    #aqua,
+    #footer {
+      position: absolute;
+      width: 18.75%;
+      aspect-ratio: 1;
+    }
+
+    #navy {
+      top: 0;
+      left: 0;
+      background-color: #001f3f;
+    }
+
+    #teal {
+      top: 0;
+      right: 0;
+      background-color: #39cccc;
+    }
+
+    #blue {
+      bottom: 0;
+      left: 0;
+      background-color: #0074d9;
+    }
+
+    #aqua {
+      bottom: 0;
+      right: 0;
+      background-color: #7fdbff;
+    }
+
+    #footer {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Exercise 4</h1>
+
+  <div id="wrapper">
+    <div id="navy">Navy</div>
+    <div id="teal">Teal</div>
+    <div id="blue">Blue</div>
+    <div id="aqua">Aqua</div>
+    <footer id="footer">Footer</footer>
+  </div>
+</body>
+</html>
